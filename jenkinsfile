@@ -5,7 +5,7 @@ pipeline {
     stages {
         stage('Hello') {
             steps {
-                powershell 'Write-Host "Hello World from Jenkins on Windows!"'
+                powershell 'Write-Host "Hello World from Jenkins on Windows!!"'
             }
         }
     }
